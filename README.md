@@ -45,4 +45,4 @@ A software engineer with a passion for building scalable, well-crafted applicati
 
 ### 🛠 Tech Stack
 
-![](https://skillicons.dev/icons?i=go,rust,py,java,c,nodejs,flask,express,postgres,mysql,mongodb,docker,kubernetes,git,linux,bash)
+<img src="https://skillicons.dev/icons?i=go,rust,py,java,c,nodejs,flask,express,postgres,mysql,mongodb,docker,kubernetes,git,linux,bash&perline=16" height="40" />
