@@ -15,8 +15,22 @@ A software engineer with a passion for building scalable, well-crafted applicati
 ---
 
 - 📫 **Contact:** devmind.tan@gmail.com
-- 🌐 **Website:** https://my-portfolio-eight-opal-45.vercel.app
+- 🌐 **Porfolio:** [my-porfolio](https://my-portfolio-blog-devmindtan.vercel.app)
 ---
+
+### 🛠 Projects
+
+#### [VERZIK](https://github.com/devmindtan/VERZIK) - SDK & Protocol for decentralized document verification on Web3.
+> `Solidity` `TypeScript` `Python` `EIP-712` `IPFS`
+
+#### [DatapolisX (KLTN_2026)](https://github.com/devmindtan/KLTN_2026) - AI-powered urban traffic flow prediction and decision support system.
+> `YOLO` `Random Forest` `Kubernetes` `Python` `TypeScript`
+
+#### [PlantSentry](https://github.com/devmindtan/my-iot-project/tree/main/plant-sentry) - IoT-based plant monitoring solution integrated with a cross-platform mobile app.
+> `Flutter` `Arduino/ESP32` `C++` `Flask`
+
+#### [My Portfolio & Blog](https://github.com/devmindtan/my-portfolio-blog) - A personal space to showcase my journey, featuring automated CV rendering and technical blogging.
+> `React` `Tailwind CSS` `Markdown`
 
 ### Connect with me
 
@@ -31,4 +45,4 @@ A software engineer with a passion for building scalable, well-crafted applicati
 
 ### 🛠 Tech Stack
 
-![](https://skillicons.dev/icons?i=go,rust,py,java,c,nodejs,django,flask,express,postgres,mysql,mongodb,redis,sqlite,docker,kubernetes,nginx,grafana,git,linux,bash)
+![](https://skillicons.dev/icons?i=go,rust,py,java,c,nodejs,flask,express,postgres,mysql,mongodb,docker,kubernetes,git,linux,bash)
