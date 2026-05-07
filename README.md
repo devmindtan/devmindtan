@@ -30,7 +30,7 @@ A software engineer with a passion for building scalable, well-crafted applicati
 > `Flutter` `Arduino/ESP32` `C++` `Flask`
 
 #### [My Portfolio & Blog](https://github.com/devmindtan/my-portfolio-blog) - A personal space to showcase my journey, featuring automated CV rendering and technical blogging.
-> `React` `Tailwind CSS` `Markdown`
+> `React` `Tailwind CSS` `Render CV` `Blog`
 
 ### Connect with me
 
