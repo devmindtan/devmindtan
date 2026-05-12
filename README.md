@@ -23,7 +23,7 @@ A software engineer with a passion for building scalable, well-crafted applicati
 #### [VERZIK](https://github.com/devmindtan/VERZIK) - SDK & Protocol for decentralized document verification on Web3.
 > `Solidity` `TypeScript` `Python` `EIP-712` `IPFS`
 
-#### [DatapolisX (KLTN_2026)](https://github.com/devmindtan/KLTN_2026) - AI-powered urban traffic flow prediction and decision support system.
+#### [Smartcity (KLTN_2026)](https://github.com/devmindtan/KLTN_2026) - AI-powered urban traffic flow prediction and decision support system.
 > `YOLO` `Random Forest` `Kubernetes` `Python` `TypeScript`
 
 #### [PlantSentry](https://github.com/devmindtan/my-iot-project/tree/main/plant-sentry) - IoT-based plant monitoring solution integrated with a cross-platform mobile app.
